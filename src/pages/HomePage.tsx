@@ -6,23 +6,19 @@
 
 import React from 'react';
 import HeroSection from './HomePage/sections/Hero';
-import AboutSection from './HomePage/sections/About';
-import FeaturesSection from './HomePage/sections/Features';
 import ServicesBentoSection from './HomePage/sections/ServicesBento';
 import TestimonialsSection from './HomePage/sections/Testimonials';
 import FaqSection from './HomePage/sections/Faq';
 
 
 import PricingSection from './HomePage/sections/Pricing';
-import ContactSection from './HomePage/sections/Contact';export default function HomePage(): React.JSX.Element {
+import ContactSection from './HomePage/sections/Contact';
+
+export default function HomePage(): React.JSX.Element {
   return (
 <>
   <HeroSection />
       <PricingSection />
-
-  <AboutSection />
-
-  <FeaturesSection />
 
   <ServicesBentoSection />
 
