@@ -1,14 +1,12 @@
-import { motion } from "motion/react"
 import ScrollReveal from "@/components/ui/ScrollReveal"
-import Button from "@/components/ui/Button"
 
 export default function PricingSection() {
   return (
-    <section data-webild-section="pricing" id="pricing" className="relative w-full py-12 bg-background">
+    <section data-webild-section="pricing" id="pricing" className="relative w-full bg-background">
       <div className="w-content-width mx-auto">
         <ScrollReveal variant="slide-up">
-          <div className="max-w-2xl mx-auto bg-[#4a8b2c] rounded-3xl p-2 relative shadow-xl">
-            <div className="border-2 border-dashed border-white/70 rounded-2xl p-8 text-center text-white relative overflow-hidden">
+          <div className="max-w-content-width mx-auto bg-[#4a8b2c] rounded-theme p-2 relative shadow-xl">
+            <div className="border-2 border-dashed border-white/70 rounded-theme p-8 text-center text-white relative overflow-hidden">
               
               {/* Ribbon */}
               <div className="absolute top-6 left-1/2 -translate-x-1/2 w-full max-w-[80%]">
@@ -19,7 +17,7 @@ export default function PricingSection() {
                 </div>
               </div>
 
-              <div className="mt-16 mb-4 flex items-center justify-center gap-4">
+              <div className="mb-4 flex items-center justify-center gap-4">
                 <div className="h-[1px] bg-white/50 flex-1 max-w-[100px]"></div>
                 <h3 className="text-xl md:text-2xl font-semibold tracking-wide">STARTING AT</h3>
                 <div className="h-[1px] bg-white/50 flex-1 max-w-[100px]"></div>
@@ -27,7 +25,7 @@ export default function PricingSection() {
 
               <div className="flex items-baseline justify-center gap-2 mb-6">
                 <span className="text-5xl md:text-7xl font-bold">$</span>
-                <span className="text-8xl md:text-9xl font-bold leading-none">45</span>
+                <span className="text-8xl md:text-9xl font-bold leading-none">50</span>
                 <span className="text-3xl md:text-4xl font-bold">/MONTH</span>
               </div>
 
