@@ -27,7 +27,7 @@ export default function PricingSection() {
 
               <div className="flex items-baseline justify-center gap-2 mb-6">
                 <span className="text-5xl md:text-7xl font-bold">$</span>
-                <span className="text-8xl md:text-9xl font-bold leading-none">45</span>
+                <span className="text-8xl md:text-9xl font-bold leading-none">50</span>
                 <span className="text-3xl md:text-4xl font-bold">/MONTH</span>
               </div>
 
