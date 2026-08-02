@@ -12,7 +12,7 @@ export default function HeroSection(): React.JSX.Element {
         textAnimation="slide-up"
         brand="AMERIGRASS"
         imageSrc="https://storage.googleapis.com/webild/users/user_3GMdm7yk6wEN7W9hhWl6vUrowgd/uploaded-1783798086871-wv8aa2nd.png"
-        secondaryButton={{"text":"Call 407-498-6541","href":"tel:407-498-6541"}}
+        secondaryButton={{"href":"tel:321-371-1673","text":"Call 321-371-1673"}}
       />
     </div>
   );
